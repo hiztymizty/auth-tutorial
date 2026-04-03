@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Auth Tutor{% endblock %}
+
+{% block content %}
+<h2>Dashboard</h2>
+
+<p style="text-align: center; font-size: 1.2rem; margin-bottom: 1.5rem;">
+    Welcome, <strong style="color: #e94560;">{{ username }}</strong>!
+</p>
+
+<p style="text-align: center; color: #a0a0c0; margin-bottom: 1.5rem;">
+    You are logged in. This page is protected — only authenticated
+    users can see it.
+</p>
+
+<a class="btn" href="/logout">Log Out</a>
+{% endblock %}
