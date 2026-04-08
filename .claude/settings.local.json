@@ -1,7 +1,25 @@
 {
   "permissions": {
     "allow": [
-      "Bash(touch:*)"
+      "Bash(touch:*)",
+      "Bash(python -m pytest tests/test_display.py -v)",
+      "Bash(python -m pytest tests/test_progress.py -v)",
+      "Bash(python -m pytest tests/test_checker.py -v)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(python -c \"from utils.display import banner; print\\(banner\\('Test'\\)\\)\")",
+      "Bash(python -c \"from utils.progress import load_progress; print\\(load_progress\\('nonexistent.json'\\)\\)\")",
+      "Bash(PYTHONUTF8=1 python -c \"from utils.display import banner; print\\(banner\\('Test'\\)\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(python -c \"from lessons.level_1_authentication.lesson import run_lesson; print\\('OK'\\)\")",
+      "Bash(python -c \"from lessons.level_1_authentication.quiz import QUESTIONS; print\\(f'{len\\(QUESTIONS\\)} questions'\\)\")",
+      "Bash(python -c \"from lessons.level_1_authentication.exercises.checker_1 import check; print\\('checker OK'\\)\")",
+      "Bash(python -c \"from lessons.level_1_authentication.exercises.exercise_1 import authenticate, login, users; print\\(f'exercise OK, users={users}'\\)\")",
+      "Bash(python -c \"from lessons.level_1_authentication.exercises.solution_1 import authenticate, login, users; print\\(f'solution OK, {len\\(users\\)} users'\\)\")",
+      "Bash(python -c \"from lessons.level_5_web_login.exercises.checker_1 import check; r = check\\(\\); print\\(f'Checker works: {r.passed} - {r.message}'\\)\")",
+      "Bash(python -c \"from lessons.level_5_web_login.exercises.solution_1 import ROUTE_CODE, TEMPLATE_CODE; print\\(f'Solution: route={len\\(ROUTE_CODE\\)} chars, template={len\\(TEMPLATE_CODE\\)} chars'\\)\")",
+      "Bash(python -c \"from lessons.level_7_jwt_api.lesson import run_lesson; print\\('OK'\\)\")",
+      "Bash(python -c \"from lessons.level_7_jwt_api.quiz import QUESTIONS; print\\(f'{len\\(QUESTIONS\\)} questions'\\)\")",
+      "Bash(python -c \"from lessons.level_7_jwt_api.exercises.exercise_1 import create_token, verify_token, api_login, api_protected; print\\('Exercise imports OK'\\)\")"
     ]
   }
 }

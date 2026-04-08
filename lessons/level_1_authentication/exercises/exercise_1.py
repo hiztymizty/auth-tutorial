@@ -24,20 +24,33 @@ Hints:
 """
 
 # TODO: Add at least 3 username:password pairs
-users = {}
+users = {
+    "alice": "password123",
+    "bob": "securepass",
+    "charlie": "mypassword"
+
+}
 
 
 def authenticate(username, password):
     """Return True if credentials are valid, False otherwise."""
     # TODO: Implement this function
-    pass
+    if username in users and users[username] == password:
+        return True
+    else :
+        return False
 
 
 def login():
     """Ask for credentials and attempt to log the user in."""
     # TODO: Implement this function
-    pass
+    username = input("Username: ")
+    password = input("Password: ")
 
+    if authenticate(username, password):
+        print(f"Welcome")
+    else :
+        print("Invalid username/password")
 
 if __name__ == "__main__":
     login()
